@@ -3,14 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#14808C">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tractar">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32-v2.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16-v2.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon-v2.png">
 <title>Tractar — CRM de vendas para equipes que crescem</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --amber:#E8A317;
-  --amber-glow:rgba(232,163,23,0.15);
+  --amber:#14808C;
+  --amber-glow:rgba(20,128,140,0.15);
   --green:#2E7D4F;
   --red:#C0392B;
   --blue:#2B6CA3;
@@ -57,7 +66,7 @@ nav{
   width:38px;height:38px;border-radius:9px;
   background:var(--amber);
   display:flex;align-items:center;justify-content:center;
-  font-family:'Outfit',sans-serif;font-weight:900;font-size:16px;color:#0C0F14;
+  font-family:'Outfit',sans-serif;font-weight:900;font-size:16px;color:#FFFFFF;
 }
 .nav-name{font-family:'Outfit',sans-serif;font-weight:800;font-size:20px;color:var(--ink);}
 .nav-links{display:flex;align-items:center;gap:32px;}
@@ -73,13 +82,13 @@ nav{
 }
 .btn-ghost-nav:hover{border-color:rgba(255,255,255,0.2);color:var(--ink);}
 .btn-amber-nav{
-  font-size:14px;font-weight:700;color:#0C0F14;
+  font-size:14px;font-weight:700;color:#FFFFFF;
   background:var(--amber);border:none;
   padding:9px 22px;border-radius:8px;cursor:pointer;
   font-family:'Inter',sans-serif;text-decoration:none;
-  transition:opacity .2s;
+  transition:all .2s;
 }
-.btn-amber-nav:hover{opacity:.85;}
+.btn-amber-nav:hover{background:#0F6B76;}
 
 /* ============ HERO ============ */
 .hero{
@@ -94,7 +103,7 @@ nav{
   position:absolute;
   top:30%;left:50%;transform:translate(-50%,-50%);
   width:800px;height:600px;
-  background:radial-gradient(ellipse,rgba(232,163,23,0.08) 0%,transparent 70%);
+  background:radial-gradient(ellipse,rgba(20,128,140,0.08) 0%,transparent 70%);
   pointer-events:none;
 }
 .hero-glow-2{
@@ -106,8 +115,8 @@ nav{
 }
 .hero-badge{
   display:inline-flex;align-items:center;gap:8px;
-  background:var(--amber-glow);border:1px solid rgba(232,163,23,0.2);
-  color:var(--amber);font-size:12px;font-weight:700;letter-spacing:1px;
+  background:rgba(20,128,140,0.3);border:1px solid rgba(20,128,140,0.5);
+  color:#7ED6DE;font-size:12px;font-weight:700;letter-spacing:1px;
   text-transform:uppercase;padding:6px 16px;border-radius:999px;
   margin-bottom:28px;
   animation:fadeUp .6s ease both;
@@ -121,7 +130,7 @@ nav{
 }
 .hero-h1 em{
   font-style:normal;
-  -webkit-background-clip:text; background-clip:text; color:transparent; background-image:linear-gradient(135deg, var(--amber) 0%, #F5C842 100%);
+  -webkit-background-clip:text; background-clip:text; color:transparent; background-image:linear-gradient(135deg, var(--amber) 0%, #7ED6DE 100%);
   
 }
 .hero-sub{
@@ -135,13 +144,13 @@ nav{
   margin-bottom:64px;
 }
 .btn-hero-primary{
-  background:var(--amber);color:#0C0F14;border:none;
+  background:var(--amber);color:#FFFFFF;border:none;
   font-size:16px;font-weight:700;padding:14px 32px;border-radius:10px;
   cursor:pointer;font-family:'Inter',sans-serif;text-decoration:none;
   display:inline-flex;align-items:center;gap:8px;
-  transition:opacity .2s,transform .15s;
+  transition:background .2s,transform .15s;
 }
-.btn-hero-primary:hover{opacity:.88;transform:translateY(-1px);}
+.btn-hero-primary:hover{background:#0F6B76;transform:translateY(-1px);}
 .btn-hero-ghost{
   background:rgba(255,255,255,0.06);color:var(--ink);
   border:1px solid rgba(255,255,255,0.12);
@@ -204,7 +213,7 @@ nav{
 .stat-item:last-child{border-right:none;}
 .stat-num{
   font-family:'Outfit',sans-serif;font-weight:900;
-  font-size:clamp(36px,5vw,56px);color:var(--amber);
+  font-size:clamp(36px,5vw,56px);color:#7ED6DE;
   line-height:1;margin-bottom:8px;
 }
 .stat-lbl{font-size:13px;color:var(--ink-soft);}
@@ -213,7 +222,7 @@ nav{
 .section{position:relative;z-index:1;padding:100px 48px;}
 .section-tag{
   font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
-  color:var(--amber);margin-bottom:14px;display:block;
+  color:#7ED6DE;margin-bottom:14px;display:block;
 }
 .section-h2{
   font-family:'Outfit',sans-serif;font-weight:800;
@@ -238,7 +247,7 @@ nav{
 .feature-card:nth-child(4),.feature-card:nth-child(5),.feature-card:nth-child(6){border-bottom:none;}
 .feature-icon{
   width:44px;height:44px;border-radius:10px;
-  background:var(--amber-glow);border:1px solid rgba(232,163,23,0.2);
+  background:var(--amber-glow);border:1px solid rgba(20,128,140,0.2);
   display:flex;align-items:center;justify-content:center;
   margin-bottom:18px;font-size:20px;
 }
@@ -266,10 +275,10 @@ nav{
   color:var(--ink-faint);flex:0 0 36px;
   transition:all .2s;
 }
-.how-step.active .how-step-num{background:var(--amber);border-color:var(--amber);color:#0C0F14;}
+.how-step.active .how-step-num{background:var(--amber);border-color:var(--amber);color:#FFFFFF;}
 .how-step-content h3{font-family:'Outfit',sans-serif;font-weight:700;font-size:16px;margin-bottom:6px;}
 .how-step-content p{font-size:13px;color:var(--ink-soft);line-height:1.6;}
-.how-step.active .how-step-content h3{color:var(--amber);}
+.how-step.active .how-step-content h3{color:#7ED6DE;}
 .how-visual{
   background:var(--panel);border:1px solid var(--line);
   border-radius:16px;padding:28px;
@@ -289,11 +298,11 @@ nav{
   transition:border-color .2s,transform .2s;
   position:relative;
 }
-.plan-card:hover{border-color:rgba(232,163,23,0.3);transform:translateY(-4px);}
-.plan-card.featured{border-color:var(--amber);background:rgba(232,163,23,0.05);}
+.plan-card:hover{border-color:rgba(20,128,140,0.3);transform:translateY(-4px);}
+.plan-card.featured{border-color:var(--amber);background:rgba(20,128,140,0.1);}
 .plan-popular{
   position:absolute;top:14px;right:14px;
-  background:var(--amber);color:#0C0F14;
+  background:var(--amber);color:#FFFFFF;
   font-size:9px;font-weight:800;letter-spacing:.5px;
   padding:3px 8px;border-radius:999px;text-transform:uppercase;
 }
@@ -315,7 +324,7 @@ nav{
   display:flex;align-items:center;justify-content:center;
   font-size:9px;flex:0 0 16px;margin-top:1px;
 }
-.plan-feat-check.amber{background:var(--amber-glow);color:var(--amber);}
+.plan-feat-check.amber{background:rgba(20,128,140,0.3);color:#7ED6DE;}
 .plan-feat-dash{
   width:16px;height:16px;border-radius:50%;
   background:rgba(255,255,255,0.05);color:var(--ink-faint);
@@ -326,12 +335,14 @@ nav{
   width:100%;padding:11px;border-radius:8px;
   font-size:13px;font-weight:700;cursor:pointer;
   font-family:'Inter',sans-serif;border:none;
-  transition:opacity .15s;
+  transition:all .15s;
 }
 .btn-plan:hover{opacity:.85;}
-.btn-plan.primary{background:var(--amber);color:#0C0F14;}
+.btn-plan.primary{background:var(--amber);color:#FFFFFF;}
+.btn-plan.primary:hover{background:#0F6B76;opacity:1;}
 .btn-plan.secondary{background:rgba(255,255,255,0.08);color:var(--ink);border:1px solid rgba(255,255,255,0.12);}
-.btn-plan.outline{background:transparent;color:var(--amber);border:1px solid var(--amber);}
+.btn-plan.outline{background:transparent;color:#7ED6DE;border:1px solid var(--amber);}
+.btn-plan.outline:hover{background:rgba(20,128,140,0.3);opacity:1;}
 
 /* ============ CTA FINAL ============ */
 .cta-section{
@@ -342,7 +353,7 @@ nav{
 .cta-glow{
   position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
   width:600px;height:400px;
-  background:radial-gradient(ellipse,rgba(232,163,23,0.1) 0%,transparent 70%);
+  background:radial-gradient(ellipse,rgba(20,128,140,0.1) 0%,transparent 70%);
   pointer-events:none;
 }
 .cta-h2{
@@ -350,7 +361,7 @@ nav{
   font-size:clamp(36px,6vw,64px);line-height:1.1;
   margin-bottom:20px;
 }
-.cta-h2 em{font-style:normal;color:var(--amber);}
+.cta-h2 em{font-style:normal;color:#7ED6DE;}
 .cta-sub{font-size:18px;color:var(--ink-soft);margin-bottom:40px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.6;}
 
 /* ============ FOOTER ============ */
@@ -365,7 +376,7 @@ footer{
 .footer-mark{
   width:30px;height:30px;border-radius:7px;
   background:var(--amber);display:flex;align-items:center;justify-content:center;
-  font-family:'Outfit',sans-serif;font-weight:900;font-size:13px;color:#0C0F14;
+  font-family:'Outfit',sans-serif;font-weight:900;font-size:13px;color:#FFFFFF;
 }
 .footer-name{font-family:'Outfit',sans-serif;font-weight:800;font-size:16px;}
 .footer-links{display:flex;gap:28px;flex-wrap:wrap;}
@@ -384,7 +395,7 @@ footer{
   border:none;cursor:pointer;font-family:'Inter',sans-serif;
   background:transparent;color:var(--ink-soft);transition:all .2s;
 }
-.toggle-btn.active{background:var(--amber);color:#0C0F14;}
+.toggle-btn.active{background:var(--amber);color:#FFFFFF;}
 .toggle-desc{font-size:11px;font-weight:700;background:rgba(46,125,79,0.2);color:#6FCF97;padding:2px 7px;border-radius:5px;}
 .plans-header{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:20px;}
 
@@ -486,11 +497,11 @@ footer{
             </div>
           </div>
           <div>
-            <div class="screen-col-head" style="background:rgba(232,163,23,0.15);color:#E8A317;">Proposta</div>
+            <div class="screen-col-head" style="background:rgba(20,128,140,0.15);color:#14808C;">Proposta</div>
             <div class="screen-card" style="animation-delay:.2s">
               <div class="screen-card-name">Tech Solutions</div>
               <div class="screen-card-meta">LinkedIn · R$ 45.000</div>
-              <div class="screen-card-bar" style="background:rgba(232,163,23,0.5);width:75%;"></div>
+              <div class="screen-card-bar" style="background:rgba(20,128,140,0.5);width:75%;"></div>
             </div>
           </div>
           <div>
@@ -803,3 +814,4 @@ document.querySelector('.stats') && statsObserver.observe(document.querySelector
 </script>
 </body>
 </html>
+
